@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d35">
+<title>আল-মিফতাহ — ইসলামিক সমাহার (ওয়েবসাইট)</title>
+<meta name="description" content="আল-মিফতাহ ওয়েবসাইট: কুরআন, হাদিস, দোয়া, মাসআলা ও ইসলামিক লেখা। অ্যাপ ডাউনলোড করতে ডাউনলোড পাতায় যান।">
+<link rel="canonical" href="https://ahmadjakwan25-commits.github.io/website.html">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap');
+:root{--green:#176b5b;--deep:#102f3b;--gold:#d7ad63;--cream:#f8f7f1;--ink:#20343b;--muted:#66777b;--white:#fffefa;--violet:#5b668f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;font-family:'Hind Siliguri',sans-serif;color:var(--ink);background:linear-gradient(135deg,#f8f8f3 0%,#edf4f0 46%,#f3eff8 100%);isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,rgba(23,107,91,.16) 1.15px,transparent 1.4px),radial-gradient(circle,rgba(215,173,99,.20) 1px,transparent 1.3px),linear-gradient(135deg,rgba(248,248,243,.15),rgba(237,244,240,.15));background-size:18px 18px,31px 31px,100% 100%;background-position:0 0,9px 11px,0 0}
+::selection{background:#d9c18f;color:#173e32}
+a{text-decoration:none;color:inherit}.topline{height:5px;background:linear-gradient(90deg,#174b3d,#c69b55,#7c9a77,#174b3d)}
+header{position:sticky;top:0;z-index:20;background:rgba(16,47,59,.91);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#fff;box-shadow:0 8px 30px #102e2520;border-bottom:1px solid #ffffff18}
+.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:45px;height:45px;border:1px solid #d9bd84;border-radius:14px;display:grid;place-items:center;color:#e8d2a5;font-size:25px;background:#ffffff0c}.brand strong{display:block;font-size:20px;line-height:1.1}.brand small{color:#d9cba9;font-size:12px;letter-spacing:.5px}
+nav{display:flex;align-items:center;gap:23px;font-size:15px}nav a{color:#f3f2e9;transition:.2s}nav a{position:relative}nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:2px;background:#e7c98e;transition:right .2s}nav a:hover{color:#e7c98e}nav a:hover:after{right:0}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:9px;padding:7px 11px;font-size:20px}
+.hero{max-width:1160px;margin:35px auto 28px;padding:0 22px}.hero-panel{position:relative;overflow:hidden;border-radius:28px;padding:62px 7%;min-height:390px;color:white;background:radial-gradient(circle at 83% 22%,#ffffff24 0 2px,transparent 3px),radial-gradient(circle at 75% 70%,#ffffff1c 0 2px,transparent 3px),linear-gradient(115deg,#0d332b,#1c5b47 58%,#82966b);background-size:28px 28px,37px 37px,100% 100%;box-shadow:0 22px 55px #173e3033;border:1px solid #ffffff26}
+.hero-panel:before,.hero-panel:after{content:"۞";position:absolute;color:#ffffff12;font-size:230px;line-height:1}.hero-panel:before{right:5%;top:-25px}.hero-panel:after{right:26%;bottom:-100px;font-size:180px}
+.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#f1d9a7;border:1px solid #e8d5a455;padding:6px 14px;border-radius:30px;font-size:13px;background:#ffffff0b}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.25;margin:20px 0 12px;font-weight:700}.hero h1 span{color:#f1d49a}.hero p{font-size:17px;line-height:1.9;color:#e4eee7;max-width:580px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:12px;font-weight:600;transition:.2s}.btn-gold{background:linear-gradient(135deg,#e7ca91,#c69b55);color:#24392f;box-shadow:0 7px 18px #081d172e}.btn-outline{border:1px solid #ffffff8a;color:white;background:#ffffff0b}.btn:hover{transform:translateY(-2px)}
+.section{max-width:1160px;margin:0 auto;padding:28px 22px}.section-head{text-align:center;margin-bottom:25px}.section-head .mini{color:#a17a3e;font-size:13px;font-weight:600;letter-spacing:1px}.section-head h2{font-size:30px;color:var(--deep);margin:4px 0;letter-spacing:.1px}.section-head p{color:var(--muted);margin:0}.section-head h2:after{content:"";display:block;width:54px;height:3px;border-radius:9px;margin:10px auto 0;background:linear-gradient(90deg,#176b5b,#d7ad63)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{position:relative;background:#fffdf0d9;border:1px solid #e6dfce;border-radius:21px;padding:24px;box-shadow:0 10px 30px #2943330d;transition:transform .28s ease,box-shadow .28s ease;overflow:hidden;backdrop-filter:blur(5px)}.feature:hover{transform:translateY(-6px);box-shadow:0 18px 38px #214b3c20;border-color:#d6c08e}.feature:after{content:"";position:absolute;width:90px;height:90px;border:1px dashed #c9ad78;border-radius:50%;right:-35px;bottom:-38px;opacity:.5}.feature-icon{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#e5f2eb,#e8eafa);color:#176b5b;display:grid;place-items:center;font-size:24px;margin-bottom:12px}.feature h3{margin:0 0 7px;color:#164e50;font-size:19px}.feature p{margin:0;color:#69756e;line-height:1.7;font-size:14px}
+.quote{max-width:1160px;margin:20px auto 45px;padding:0 22px}.quote-inner{background:linear-gradient(120deg,#f4ead5 0%,#e2f0e9 52%,#e9eafa 100%);border:1px solid #e0dfd1;border-radius:22px;text-align:center;padding:34px 20px;position:relative;overflow:hidden}.quote-inner:before{content:"۞";position:absolute;left:18px;top:-44px;font-size:130px;color:#176b5b0c}.arabic{font-family:'Amiri',serif;font-size:clamp(25px,4vw,37px);color:#176b5b;line-height:1.7}.translation{font-size:16px;color:#53665b;margin:8px 0 0}.reference{font-size:12px;color:#9b7945;margin-top:9px}
+.latest{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}.article{background:#fffdf0e8;border:1px solid #e6dfce;border-radius:18px;padding:22px}.article-tag{font-size:12px;color:#a17a3e;font-weight:600}.article h3{color:#164e50;margin:8px 0;font-size:20px}.article p{color:#69756e;line-height:1.8;margin:0}.article-list{display:grid;gap:12px}.article-row{display:flex;gap:13px;align-items:center;background:#fffdf0e8;border:1px solid #e6dfce;border-radius:15px;padding:14px}.article-row .date{background:linear-gradient(135deg,#e5f2eb,#e8eafa);color:#176b5b;border-radius:10px;padding:7px 10px;text-align:center;min-width:52px;font-size:12px}.article-row strong{display:block;color:#214b3c}.article-row small{color:#79837c}
+footer{background:linear-gradient(115deg,#102f3b,#124b43 70%,#263e56);color:#eaf0e9;margin-top:35px;padding:35px 22px 18px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-inner h3{margin:0 0 8px;color:#f1d49a}.footer-inner p{margin:0;color:#c7d4ca;line-height:1.8;max-width:450px}.foot-links{display:flex;gap:18px;flex-wrap:wrap;color:#e5e9df;font-size:14px}.copyright{max-width:1160px;margin:25px auto 0;border-top:1px solid #ffffff22;padding-top:14px;text-align:center;color:#aebfb2;font-size:12px}
+.dl-wrap{display:flex;justify-content:center;margin-top:22px}.btn-dl{background:linear-gradient(135deg,#176b5b,#0d332b);color:#f1d49a;border:1.5px solid #d7ad63;padding:14px 30px;font-size:18px;border-radius:16px;box-shadow:0 10px 24px #173e3040}@media(max-width:440px){.btn-dl{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media(max-width:760px){.nav{padding:10px 16px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:12px;right:12px;padding:16px;background:#10382f;border:1px solid #ffffff24;border-radius:14px;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:10px 8px;border-bottom:1px solid #ffffff16}.hero{margin-top:18px;padding:0 14px}.hero-panel{padding:42px 24px;min-height:360px;border-radius:22px}.hero p{font-size:15px}.section{padding:23px 14px}.grid{grid-template-columns:1fr 1fr;gap:12px}.feature{padding:17px}.feature h3{font-size:17px}.latest{grid-template-columns:1fr}.quote{padding:0 14px}.section-head h2{font-size:26px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.brand strong{font-size:18px}.hero h1{font-size:34px}.hero-panel:before{right:-45px}.actions .btn{flex:1}}
+
+body.qlock{overflow:hidden}
+.qr{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;background:var(--cream)}
+.qr[hidden]{display:none}
+.qr-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(16,47,59,.96);color:#fff;border-bottom:1px solid #ffffff18}
+.qr-bar h2{flex:1;margin:0;font-size:18px;text-align:center;line-height:1.3}
+.qr-btn{background:#ffffff14;border:1px solid #ffffff55;color:#fff;border-radius:10px;padding:7px 13px;font:inherit;font-size:15px;cursor:pointer}
+.qr-btn[hidden]{display:none}
+.qr-body{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+.qr-in{max-width:820px;margin:0 auto;padding:16px 14px 40px}
+.qr-search{width:100%;padding:12px 16px;border-radius:14px;border:1.5px solid #d6c08e;background:#fffdf0;font:inherit;font-size:16px;color:var(--ink);margin-bottom:14px}
+.qr-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.qr-list li[hidden]{display:none}
+@media(max-width:520px){.qr-list{grid-template-columns:1fr}}
+.qr-list button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#fffdf0e8;border:1px solid #e6dfce;border-radius:14px;padding:11px 13px;font:inherit;color:var(--ink);cursor:pointer}
+.qr-list button:hover{border-color:#d6c08e}
+.qn{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:14px;color:#176b5b;background:linear-gradient(135deg,#e5f2eb,#e8eafa)}
+.qm{flex:1;min-width:0}.qm b{display:block;color:#164e50;font-size:17px;line-height:1.3}.qm small{color:#79837c;font-size:12.5px}
+.qr-empty,.qr-msg{text-align:center;color:var(--muted);padding:30px 10px}
+.qr-msg button{margin-top:12px;background:linear-gradient(135deg,#e7ca91,#c69b55);color:#24392f;border:0;border-radius:12px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer}
+.qs-head{text-align:center;margin:6px 0 18px}.qs-head h3{margin:2px 0;color:var(--deep);font-size:22px}.qs-head small{color:var(--muted)}
+.bism{font-family:'Amiri',serif;text-align:center;font-size:30px;color:#176b5b;margin:0 0 18px;line-height:1.9}
+.ay{background:#fffdf0e8;border:1px solid #e6dfce;border-radius:16px;padding:16px 16px 14px;margin-bottom:12px}
+.ay-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ay-no{min-width:34px;height:34px;padding:0 8px;border-radius:17px;display:grid;place-items:center;font-size:13px;font-weight:600;color:#176b5b;background:linear-gradient(135deg,#e5f2eb,#e8eafa)}
+.ay-ar{font-family:'Amiri',serif;font-size:calc(30px * var(--qz,1));line-height:2.1;color:#17382f;text-align:right;direction:rtl;margin:0}
+.ay-bn{font-size:calc(16.5px * var(--qz,1));line-height:1.85;color:#3d5148;margin:8px 0 0}
+.qs-nav{display:flex;gap:10px;justify-content:space-between;margin-top:20px}
+.qs-nav button{flex:1;background:#fffdf0;border:1px solid #d6c08e;color:#164e50;border-radius:12px;padding:11px;font:inherit;font-weight:600;cursor:pointer}
+.qs-nav button[disabled]{opacity:.4;cursor:default}
+.qr-credit{text-align:center;color:#9b7945;font-size:12px;margin-top:18px}
+
+.fx-in{max-width:620px;margin:0 auto;padding:14px 14px 90px}
+.fx-hero{position:relative;overflow:hidden;border-radius:26px;padding:20px 20px 22px;color:#fff;background:radial-gradient(circle at 85% 8%,rgba(231,201,142,.38),transparent 45%),linear-gradient(150deg,#0b2f3b,#124b43 55%,#1c6b57);box-shadow:0 18px 40px #123d3540;border:1px solid #ffffff22}
+.fx-hero:before{content:"";position:absolute;inset:0;opacity:.35;background-image:radial-gradient(rgba(255,255,255,.4) 1px,transparent 1.5px);background-size:20px 20px;pointer-events:none}
+.fx-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fx-loc{display:flex;align-items:center;gap:8px}
+.fx-loc select{font:inherit;font-size:15px;color:#fff;background:#ffffff1c;border:1px solid #ffffff4d;border-radius:12px;padding:7px 10px;max-width:190px}
+.fx-loc select option{color:#123;background:#fff}
+.fx-gps{width:38px;height:38px;border-radius:12px;border:1px solid #ffffff4d;background:#ffffff1c;color:#fde9b4;display:grid;place-items:center;cursor:pointer}
+.fx-date{position:relative;text-align:right;font-size:13.5px;line-height:1.6;color:#d7ebe2}
+.fx-date b{display:block;color:#f1d49a;font-size:15px}
+.fx-mid{position:relative;display:flex;align-items:center;gap:18px;margin-top:18px}
+.fx-ring{flex:none;position:relative;width:128px;height:128px}
+.fx-ring svg{width:128px;height:128px;transform:rotate(-90deg)}
+.fx-ring .tr{stroke:#ffffff26}.fx-ring .pg{stroke:#f1d49a;transition:stroke-dashoffset .6s}
+.fx-ring .ic{position:absolute;inset:0;display:grid;place-items:center;font-size:34px}
+.fx-next small{display:block;color:#bfe0d3;font-size:13.5px}
+.fx-next b{display:block;font-size:30px;line-height:1.3;color:#f1d49a;margin:1px 0 2px}
+.fx-next .cd{font-size:22px;font-weight:600;letter-spacing:.3px}
+.fx-next .at{font-size:13.5px;color:#d7ebe2;margin-top:2px}
+.fx-list{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.fx-row{display:flex;align-items:center;gap:13px;background:#fffdf0e8;border:1px solid #e6dfce;border-radius:16px;padding:12px 15px;transition:.2s}
+.fx-row .ri{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:21px;background:linear-gradient(135deg,#e5f2eb,#e8eafa)}
+.fx-row b{flex:1;font-size:18px;color:#164e50}
+.fx-row b small{display:block;font-weight:400;font-size:12.5px;color:#79837c}
+.fx-row span.t{font-size:19px;font-weight:600;color:#176b5b;white-space:nowrap}
+.fx-row.done{opacity:.55}
+.fx-row.now{background:linear-gradient(135deg,#176b5b,#0d4a3f);border-color:#d7ad63;transform:scale(1.015);box-shadow:0 10px 24px #173e3040;opacity:1}
+.fx-row.now b,.fx-row.now span.t{color:#f1d49a}.fx-row.now b small{color:#cfe6dc}.fx-row.now .ri{background:#ffffff1f}
+.fx-h{margin:22px 4px 8px;color:var(--deep);font-size:16px;font-weight:700}
+.fx-mk{display:grid;gap:8px}
+.fx-mk div{display:flex;justify-content:space-between;gap:10px;background:#fff6ea;border:1px solid #efd9b4;border-radius:13px;padding:10px 14px;font-size:14.5px;color:#7a5524}
+.fx-note{margin:14px 6px 0;font-size:12.5px;line-height:1.7;color:#79837c;text-align:center}
+.fx-msg{text-align:center;color:var(--muted);padding:28px 10px}
+.fx-msg button,.fx-btn{margin-top:12px;display:inline-block;background:linear-gradient(135deg,#e7ca91,#c69b55);color:#24392f;border:0;border-radius:12px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer}
+.fx-rg{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+@media(max-width:380px){.fx-rg{grid-template-columns:1fr}}
+.fx-rc{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font:inherit;color:var(--ink);cursor:pointer;background:#fffdf0e8;border:1px solid #e6dfce;border-radius:20px;padding:18px 10px;box-shadow:0 8px 22px #29433310}
+.fx-rc:active{transform:scale(.97)}
+.fx-av{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-family:'Amiri',serif;font-size:30px;color:#f1d49a;background:linear-gradient(135deg,#176b5b,#0d332b);box-shadow:0 0 0 3px #e7ca91}
+.fx-rc b{font-size:16.5px;color:#164e50;line-height:1.35}.fx-rc small{color:#79837c;font-size:12.5px}
+.fx-ch{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#0b2f3b,#1c6b57);color:#fff;border-radius:18px;padding:12px 14px;margin-bottom:12px}
+.fx-ch .fx-av{width:48px;height:48px;font-size:24px}.fx-ch b{flex:1;font-size:17px}.fx-ch button{font:inherit;color:#fff;background:#ffffff1f;border:1px solid #ffffff55;border-radius:10px;padding:6px 12px;cursor:pointer}
+.fx-pl{position:absolute;left:0;right:0;bottom:0;z-index:2;background:rgba(11,47,59,.97);color:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom));border-top:2px solid #d7ad63}
+.fx-pl[hidden]{display:none}
+.fx-pl .tt{display:flex;align-items:center;gap:10px}
+.fx-pl .tt b{flex:1;font-size:16px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fx-pl button{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff55;background:#ffffff1c;color:#fff;font-size:17px;cursor:pointer}
+.fx-pl button.pp{background:linear-gradient(135deg,#e7ca91,#c69b55);color:#24392f;border:0}
+.fx-pl .sk{display:flex;align-items:center;gap:9px;margin-top:6px;font-size:12px;color:#cfe6dc}
+.fx-pl input[type=range]{flex:1;accent-color:#e7ca91}
+.fx-tb{text-align:center;padding-top:10px}
+.fx-tb .big{width:210px;height:210px;border-radius:50%;margin:20px auto;border:0;cursor:pointer;color:#f1d49a;font:inherit;font-size:70px;font-weight:700;background:radial-gradient(circle at 35% 30%,#2a8a73,#0d4a3f 65%,#0b2f3b);box-shadow:0 22px 44px #0b2f3b55,inset 0 0 0 6px #e7ca9188;user-select:none;-webkit-tap-highlight-color:transparent}
+.fx-tb .big:active{transform:scale(.97)}
+.fx-tb .tg{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
+.fx-tb .tg button,.fx-tb .rs{font:inherit;font-size:15px;color:#164e50;background:#fffdf0;border:1px solid #d6c08e;border-radius:30px;padding:7px 16px;cursor:pointer}
+.fx-tb .tg button.on{background:#176b5b;color:#f1d49a;border-color:#176b5b}
+.fx-tb .st{color:var(--muted);font-size:14.5px}
+.fx-st{text-align:center;padding:34px 8px}
+.fx-st .ic{width:92px;height:92px;margin:0 auto 14px;border-radius:28px;display:grid;place-items:center;font-size:46px;background:linear-gradient(135deg,#e5f2eb,#e8eafa);box-shadow:0 12px 26px #29433318}
+.fx-st h3{margin:0 0 6px;font-size:24px;color:var(--deep)}.fx-st p{margin:0 auto 6px;max-width:420px;color:var(--muted);line-height:1.8}
+.fx-st .pill{display:inline-block;margin:8px 0 14px;padding:5px 16px;border-radius:30px;background:#fff3d6;border:1px solid #e7ca91;color:#8a6428;font-weight:600;font-size:14px}
+
+.vc{position:fixed;inset:0;z-index:130;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,28,24,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.vc[hidden]{display:none}
+.vc-b{position:relative;width:100%;max-width:460px;max-height:90vh;overflow:auto;border-radius:26px;background:linear-gradient(160deg,#0b2f3b,#124b43 60%,#1c6b57);color:#fff;padding:22px 20px 20px;border:1.5px solid #d7ad63;box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.vc-b h3{margin:0 0 4px;font-size:21px;color:#f1d49a}.vc-b .s{margin:0 0 14px;color:#bfe0d3;font-size:13.5px}
+.vc-x{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:16px;cursor:pointer}
+.vc-big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.vc-big div{background:#ffffff14;border:1px solid #ffffff2e;border-radius:16px;padding:12px;text-align:center}
+.vc-big b{display:block;font-size:34px;color:#f1d49a;line-height:1.2}.vc-big span{font-size:13px;color:#d7ebe2}
+.vc-r{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.vc-r .d{flex:none;width:98px;color:#d7ebe2}.vc-r .bar{flex:1;height:12px;border-radius:8px;background:#ffffff1c;overflow:hidden}
+.vc-r .bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#e7ca91,#c69b55)}.vc-r .n{flex:none;width:44px;text-align:right;font-weight:700;color:#f1d49a}
+.vc-n{margin:12px 0 0;font-size:12px;line-height:1.7;color:#a9cbbd}
+.devb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:430px;margin:18px auto 0;padding:14px 18px;font-family:inherit;font-size:17px;font-weight:700;line-height:1.4;color:#fde68a;cursor:pointer;border-radius:30px;border:2px solid #f5c542;background:linear-gradient(135deg,#0f766e,#064e3b);box-shadow:0 10px 24px rgba(6,78,59,.28)}
+.devb:active{transform:scale(.97)}
+.dev{position:fixed;inset:0;z-index:135;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+.dev[hidden]{display:none}
+.dev .dh{position:relative;text-align:center;color:#fff;padding:18px 18px 62px;border-radius:0 0 38px 38px;background:radial-gradient(circle at 50% 20%,#12907f 0,#0b6a5e 38%,#064e3b 76%,#04382c 100%)}
+.dev .back{display:block;font-family:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(253,230,138,.55);border-radius:30px;padding:7px 16px;cursor:pointer}
+.dev .pf{width:min(230px,62vw);aspect-ratio:1;margin:22px auto 0;padding:6px;border-radius:50%;background:conic-gradient(#fff3b0,#f5c542,#14b8a6,#f5c542,#fff3b0);box-shadow:0 16px 36px rgba(0,0,0,.4),0 0 0 9px rgba(245,197,66,.16)}
+.dev .pf img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid #064e3b}
+.dev h2{margin:20px 0 6px;font-weight:400;font-size:36px;line-height:1.35;color:#fde68a}
+.dev .role{margin:0;font-size:14.5px;color:#d8f3ea}
+.dev .di{max-width:640px;margin:-34px auto 0;padding:0 16px;position:relative}
+.dev .dc{margin:0 0 16px;padding:20px 18px;border-radius:22px;background:#fff;border:1.5px solid #d3e6de;box-shadow:0 10px 26px rgba(6,78,59,.1)}
+.dev .dc p{margin:0}
+.dev .dc h3{margin:0 0 10px;padding:0 0 8px;font-size:21px;line-height:1.4;color:#064e3b;border-bottom:2px solid #f5c542}
+.dev .dc p+p{margin-top:10px}
+.dev .info b{color:#0f766e;margin-right:2px}
+.dev .dq{padding:22px 20px;text-align:center;font-size:18px;color:#fde68a;border-radius:22px;border:2px solid #f5c542;background:linear-gradient(160deg,#0f766e,#064e3b)}
+.dev{background:#f2f8f5;color:#1c2b27;font-family:"Tiro Bangla","Noto Serif Bengali","Kalpurush",serif;line-height:1.7;font-size:17px;text-align:left}
+.dev .dh{text-align:center}
+.dev .dq{text-align:center}
+.devsec{padding:6px 20px 26px;text-align:center}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home"><span class="logo">☪</span><span><strong>আল-মিফতাহ</strong><small>ইসলামিক জ্ঞান ও জীবন</small></span></a>
+    <button class="menu" id="menuBtn" aria-label="মেনু খুলুন">☰</button>
+    <nav id="mainNav"><a href="#home">হোম</a><a href="#about">পরিচিতি</a><a href="#topics">ইসলামিক বিষয়</a><a href="#articles">লেখাসমূহ</a><a href="#contact">যোগাযোগ</a><a href="index.html">ডাউনলোড</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-panel">
+    <div class="hero-content">
+      <span class="eyebrow">✦ بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ✦</span>
+      <h1>জ্ঞান, আমল ও <span>আলোর পথে</span></h1>
+      <p>কুরআন-সুন্নাহর আলোকে সুন্দর জীবন গড়ার এক ছোট্ট প্রয়াস। জানুন, শিখুন এবং জীবনের প্রতিটি পদক্ষেপে ইসলামের সৌন্দর্য ছড়িয়ে দিন।</p>
+      <div class="actions"><a class="btn btn-gold" href="#topics">বিষয়সমূহ দেখুন&nbsp; ↗</a><a class="btn btn-outline" href="#about">আমাদের সম্পর্কে</a></div>
+    </div>
+  </div>
+  <div class="dl-wrap"><a class="btn btn-dl" href="index.html">⬇&nbsp; আল-মিফতাহ ডাউনলোড করুন</a></div>
+</section>
+<section class="section" id="about">
+  <div class="section-head"><span class="mini">WELCOME TO OUR WEBSITE</span><h2>ইসলামের <span id="vcTap" style="-webkit-tap-highlight-color:transparent;user-select:none">সৌন্দর্য</span> জানুন</h2><p>বিশুদ্ধ জ্ঞান অর্জন ও নেক আমলে উদ্বুদ্ধ হওয়ার একটি সুন্দর আয়োজন</p></div>
+  <div class="grid">
+    <a class="feature" href="#quran" id="quranOpen" style="display:block;cursor:pointer"><div class="feature-icon">📖</div><h3>কুরআন</h3><p>সম্পূর্ণ কুরআন পড়ুন, মুহিউদ্দীন খান-এর বাংলা তরজমাসহ।</p></a>
+    <a class="feature" href="#hadith" id="hadithOpen" style="display:block;cursor:pointer"><div class="feature-icon">🌙</div><h3>হাদিস ও সুন্নাহ</h3><p>সিহাহ সিত্তাহর হাদিস আরবি ও বাংলাসহ পড়ুন, রাসুলুল্লাহ ﷺ-এর বাণী ও আদর্শ থেকে দিকনির্দেশনা নিন।</p></a>
+    </div>
+</section>
+<section class="quote">
+  <div class="quote-inner">
+    <div class="arabic" lang="ar" dir="rtl">وَقُل رَّبِّ زِدْنِي عِلْمًا</div>
+    <p class="translation">“হে আমার রব! আমার জ্ঞান বৃদ্ধি করে দিন।”</p>
+    <div class="reference">সূরা ত্ব-হা · ২০:১১৪</div>
+  </div>
+</section>
+<section class="section" id="topics">
+  <div class="section-head"><span class="mini">EXPLORE TOPICS</span><h2>ইসলামিক বিষয়সমূহ</h2><p>আপনার পছন্দের বিষয় নির্বাচন করে পড়া শুরু করুন</p></div>
+  <div class="grid">
+    <a class="feature" href="#f-salat" data-k="salat" style="display:block;cursor:pointer"><div class="feature-icon">🕌</div><h3>নামাজের সময়</h3><p>হানাফী মতে আজকের সময়সূচি ও বাকি সময়</p></a>
+    <a class="feature" href="#f-namaz" data-k="namaz" style="display:block;cursor:pointer"><div class="feature-icon">🕋</div><h3>নামাজ</h3><p>নিয়ম, দোয়া, মুনাজাত, ছোট সূরা</p></a>
+    <a class="feature" href="#f-tilawat" data-k="tilawat" style="display:block;cursor:pointer"><div class="feature-icon">🎧</div><h3>তেলাওয়াত</h3><p>বিভিন্ন ক্বারীর সুমধুর তিলাওয়াত শুনুন</p></a>
+    <a class="feature" href="#f-dua" data-k="dua" style="display:block;cursor:pointer"><div class="feature-icon">🤲</div><h3>দোয়া</h3><p>হাদিসের, সকাল-সন্ধ্যার, মুনাজাত, কুরআনের</p></a>
+    <a class="feature" href="#f-masail" data-k="masail" style="display:block;cursor:pointer"><div class="feature-icon">❓</div><h3>মাসায়েল</h3><p>বিষয়ভিত্তিক</p></a>
+    <a class="feature" href="#f-kitab" data-k="kitab" style="display:block;cursor:pointer"><div class="feature-icon">📚</div><h3>কিতাব</h3><p>অনলাইনে পড়ুন বা ডাউনলোড করে অফলাইনে</p></a>
+    <a class="feature" href="#f-pdf" data-k="pdf" style="display:block;cursor:pointer"><div class="feature-icon">📄</div><h3>পিডিএফ যোগ করে পড়ুন</h3><p>নিজের কিতাব যোগ করুন</p></a>
+    <a class="feature" href="#f-probondho" data-k="probondho" style="display:block;cursor:pointer"><div class="feature-icon">✍️</div><h3>প্রবন্ধ</h3><p>বিষয়ভিত্তিক লেখা</p></a>
+    <a class="feature" href="#f-live" data-k="live" style="display:block;cursor:pointer"><div class="feature-icon">📺</div><h3>ইসলামিক লাইভ</h3><p>সরাসরি সম্প্রচার</p></a>
+    <a class="feature" href="#f-qibla" data-k="qibla" style="display:block;cursor:pointer"><div class="feature-icon">🧭</div><h3>কিবলা</h3><p>দিক নির্ণয়</p></a>
+    <a class="feature" href="#f-tasbih" data-k="tasbih" style="display:block;cursor:pointer"><div class="feature-icon">📿</div><h3>তাসবিহ</h3><p>গণনা করুন</p></a>
+    <a class="feature" href="#f-amol" data-k="amol" style="display:block;cursor:pointer"><div class="feature-icon">✅</div><h3>আমল ট্র্যাকার</h3><p>প্রতিদিনের আমল</p></a>
+    <a class="feature" href="#f-quiz" data-k="quiz" style="display:block;cursor:pointer"><div class="feature-icon">🧠</div><h3>ছোটদের ইসলামিক কুইজ</h3><p>শিখুন খেলতে খেলতে</p></a>
+    <a class="feature" href="#f-names" data-k="names" style="display:block;cursor:pointer"><div class="feature-icon">🌙</div><h3>ইসলামিক নাম</h3><p>ছেলে ও মেয়েদের নাম, অর্থসহ</p></a>
+    <a class="feature" href="#f-asma" data-k="asma" style="display:block;cursor:pointer"><div class="feature-icon">✨</div><h3>আসমাউল হুসনা</h3><p>আল্লাহর সুন্দর নামসমূহ</p></a>
+    <a class="feature" href="#f-cal" data-k="cal" style="display:block;cursor:pointer"><div class="feature-icon">📅</div><h3>ক্যালেন্ডার</h3><p>তারিখ ও মাস</p></a>
+    <a class="feature" href="#f-days" data-k="days" style="display:block;cursor:pointer"><div class="feature-icon">🌠</div><h3>গুরুত্বপূর্ণ দিন</h3><p>ইসলামি দিবস</p></a>
+    <a class="feature" href="#f-hisab" data-k="hisab" style="display:block;cursor:pointer"><div class="feature-icon">📒</div><h3>হিসাবের খাতা</h3><p>আয়, ব্যয়, দেনা-পাওনা</p></a>
+    <a class="feature" href="#f-musafir" data-k="musafir" style="display:block;cursor:pointer"><div class="feature-icon">🗺️</div><h3>মুসাফির</h3><p>জেলা ভ্রমণ ও ছবি</p></a>
+    <a class="feature" href="#f-theme" data-k="theme" style="display:block;cursor:pointer"><div class="feature-icon">🎨</div><h3>থিম ও সেটিং</h3><p>নিজের মতো সাজান</p></a>
+  </div>
+</section>
+<section class="section" id="articles">
+  <div class="section-head"><span class="mini">LATEST UPDATES</span><h2>নতুন লেখা ও আলোচনা</h2><p>জ্ঞানচর্চার পথে নিয়মিত সঙ্গী হোন</p></div>
+  <div class="latest">
+    <article class="article"><span class="article-tag">বিশেষ আলোচনা</span><h3>ইলম অর্জন ও আমল করার গুরুত্ব</h3><p>ইলম মানুষের অন্তরকে আলোকিত করে এবং সঠিক আমলের পথ দেখায়। তাই উপকারী জ্ঞান অর্জনের পাশাপাশি সে অনুযায়ী জীবন পরিচালনার চেষ্টা করা প্রত্যেকের কর্তব্য।</p></article>
+    <div class="article-list">
+      <div class="article-row"><span class="date">০১<br>পাঠ</span><span><strong>নামাজের গুরুত্ব ও ফজিলত</strong><small>ইবাদত · ইসলামিক শিক্ষা</small></span></div>
+      <div class="article-row"><span class="date">০২<br>পাঠ</span><span><strong>সুন্দর চরিত্রের পরিচয়</strong><small>আদব · আত্মশুদ্ধি</small></span></div>
+      <div class="article-row"><span class="date">০৩<br>পাঠ</span><span><strong>সময়কে কাজে লাগানোর উপায়</strong><small>নসিহত · জীবন গঠন</small></span></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="footer-inner">
+    <div><h3>আল-মিফতাহ</h3><p>কুরআন ও সুন্নাহর আলোকে জ্ঞানচর্চা, নৈতিকতা এবং সুন্দর জীবন গঠনে আমাদের এই ক্ষুদ্র প্রয়াস।</p></div>
+    <div><h3>দ্রুত লিংক</h3><div class="foot-links"><a href="#home">হোম</a><a href="#topics">বিষয়সমূহ</a><a href="#articles">লেখাসমূহ</a><a href="#contact">যোগাযোগ</a><a href="index.html">ডাউনলোড</a></div></div>
+  </div>
+  <div class="devsec">
+    <button type="button" class="devb">ডেভেলপার যাকওয়ান আহমদ সম্পর্কে জানুন</button>
+  </div>
+  <div class="copyright">© ২০২৬ আল-মিফতাহ · সর্বস্বত্ব সংরক্ষিত</div>
+</footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+
+<div class="qr" id="qr" hidden role="dialog" aria-modal="true" aria-labelledby="qrT">
+  <div class="qr-bar">
+    <button type="button" class="qr-btn" id="qrBack">← ফিরে যান</button>
+    <h2 id="qrT">কুরআন</h2>
+    <button type="button" class="qr-btn" id="qrA" hidden aria-label="লেখা বড়-ছোট করুন">Aa</button>
+  </div>
+  <div class="qr-body" id="qrBody"><div class="qr-in" id="qrIn"></div></div>
+</div>
+<script>
+(function(){
+  var S=["আল-ফাতিহা|7", "আল-বাকারা|286", "আলে ইমরান|200", "আন-নিসা|176", "আল-মায়িদা|120", "আল-আনআম|165", "আল-আরাফ|206", "আল-আনফাল|75", "আত-তাওবা|129", "ইউনুস|109", "হুদ|123", "ইউসুফ|111", "আর-রাদ|43", "ইবরাহীম|52", "আল-হিজর|99", "আন-নাহল|128", "আল-ইসরা|111", "আল-কাহফ|110", "মারইয়াম|98", "ত্বা-হা|135", "আল-আম্বিয়া|112", "আল-হাজ্জ|78", "আল-মুমিনুন|118", "আন-নূর|64", "আল-ফুরকান|77", "আশ-শুআরা|227", "আন-নামল|93", "আল-কাসাস|88", "আল-আনকাবুত|69", "আর-রূম|60", "লুকমান|34", "আস-সাজদা|30", "আল-আহযাব|73", "সাবা|54", "ফাতির|45", "ইয়াসীন|83", "আস-সাফফাত|182", "সোয়াদ|88", "আয-যুমার|75", "গাফির|85", "ফুসসিলাত|54", "আশ-শূরা|53", "আয-যুখরুফ|89", "আদ-দুখান|59", "আল-জাসিয়া|37", "আল-আহকাফ|35", "মুহাম্মাদ|38", "আল-ফাতহ|29", "আল-হুজুরাত|18", "ক্বাফ|45", "আয-যারিয়াত|60", "আত-তূর|49", "আন-নাজম|62", "আল-কামার|55", "আর-রহমান|78", "আল-ওয়াকিয়া|96", "আল-হাদীদ|29", "আল-মুজাদালা|22", "আল-হাশর|24", "আল-মুমতাহিনা|13", "আস-সফ|14", "আল-জুমুআ|11", "আল-মুনাফিকূন|11", "আত-তাগাবুন|18", "আত-তালাক|12", "আত-তাহরীম|12", "আল-মুলক|30", "আল-কলম|52", "আল-হাক্কা|52", "আল-মাআরিজ|44", "নূহ|28", "আল-জিন|28", "আল-মুযযাম্মিল|20", "আল-মুদ্দাসসির|56", "আল-কিয়ামাহ|40", "আল-ইনসান|31", "আল-মুরসালাত|50", "আন-নাবা|40", "আন-নাযিআত|46", "আবাসা|42", "আত-তাকভীর|29", "আল-ইনফিতার|19", "আল-মুতাফফিফীন|36", "আল-ইনশিকাক|25", "আল-বুরূজ|22", "আত-তারিক|17", "আল-আলা|19", "আল-গাশিয়া|26", "আল-ফজর|30", "আল-বালাদ|20", "আশ-শামস|15", "আল-লাইল|21", "আদ-দুহা|11", "আল-ইনশিরাহ|8", "আত-তীন|8", "আল-আলাক|19", "আল-কদর|5", "আল-বাইয়্যিনাহ|8", "আয-যিলযাল|8", "আল-আদিয়াত|11", "আল-কারিআ|11", "আত-তাকাসুর|8", "আল-আসর|3", "আল-হুমাযা|9", "আল-ফীল|5", "কুরাইশ|4", "আল-মাউন|7", "আল-কাওসার|3", "আল-কাফিরূন|6", "আন-নাসর|3", "আল-লাহাব|5", "আল-ইখলাস|4", "আল-ফালাক্ব|5", "আন-নাস|6"];
+  var API='https://api.alquran.cloud/v1/surah/';
+  var qr=document.getElementById('qr'),body=document.getElementById('qrBody'),inn=document.getElementById('qrIn'),
+      title=document.getElementById('qrT'),aBtn=document.getElementById('qrA'),cache={},zoom=1,token=0;
+  function bn(n){try{return Number(n).toLocaleString('bn-BD');}catch(e){return String(n);}}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function info(i){var p=S[i-1].split('|');return {name:p[0],count:+p[1]};}
+
+  function showList(){
+    token++;title.textContent='কুরআন';aBtn.hidden=true;inn.textContent='';
+    var q=el('input','qr-search');q.type='search';q.placeholder='সূরার নাম বা নম্বর দিয়ে খুঁজুন';q.setAttribute('aria-label','সূরা খুঁজুন');
+    var ul=el('ul','qr-list'),empty=el('p','qr-empty','কোনো সূরা পাওয়া যায়নি');empty.hidden=true;
+    S.forEach(function(_,k){
+      var i=k+1,d=info(i),li=el('li'),b=el('button');b.type='button';
+      b.dataset.k=(i+' '+d.name).toLowerCase();
+      b.appendChild(el('span','qn',bn(i)));
+      var m=el('span','qm');m.appendChild(el('b','',d.name));m.appendChild(el('small','','আয়াত '+bn(d.count)));b.appendChild(m);
+      b.addEventListener('click',function(){location.hash='surah-'+i;});
+      li.appendChild(b);ul.appendChild(li);
+    });
+    q.addEventListener('input',function(){
+      var v=q.value.trim().toLowerCase().replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c);}),n=0;
+      [].forEach.call(ul.children,function(li){var ok=!v||li.firstChild.dataset.k.indexOf(v)>-1;li.hidden=!ok;if(ok)n++;});
+      empty.hidden=n>0;
+    });
+    inn.appendChild(q);inn.appendChild(ul);inn.appendChild(empty);
+    inn.appendChild(el('p','qr-credit','আরবি: উসমানি · বাংলা তরজমা: মুহিউদ্দীন খান · তথ্যসূত্র: alquran.cloud'));
+    body.scrollTop=0;
+  }
+
+  function fetchSurah(n){
+    if(cache[n])return Promise.resolve(cache[n]);
+    return fetch(API+n+'/editions/quran-uthmani,bn.bengali')
+      .then(function(r){if(!r.ok)throw new Error('http');return r.json();})
+      .then(function(j){
+        var a=j&&j.data&&j.data[0]&&j.data[0].ayahs,b=j&&j.data&&j.data[1]&&j.data[1].ayahs;
+        if(!a||!b||a.length!==b.length)throw new Error('bad');
+        return cache[n]={ar:a,bn:b};
+      });
+  }
+
+  var BISM='بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ';
+  function showSurah(n){
+    var my=++token,d=info(n);
+    title.textContent=bn(n)+'. '+d.name;aBtn.hidden=false;inn.textContent='';
+    inn.appendChild(el('p','qr-msg','লোড হচ্ছে…'));body.scrollTop=0;
+    fetchSurah(n).then(function(s){
+      if(my!==token)return;
+      inn.textContent='';
+      var h=el('div','qs-head');h.appendChild(el('h3','',d.name));h.appendChild(el('small','','আয়াত '+bn(d.count)));inn.appendChild(h);
+      if(n!==1&&n!==9){var bs=el('p','bism',BISM);bs.lang='ar';bs.dir='rtl';inn.appendChild(bs);}
+      s.ar.forEach(function(a,k){
+        var t=a.text;
+        if(k===0&&n!==1&&n!==9){var w=t.split(' ');if(w.length>4)t=w.slice(4).join(' ');}
+        var c=el('article','ay'),top=el('div','ay-top');
+        top.appendChild(el('span','ay-no',bn(n)+':'+bn(a.numberInSurah)));c.appendChild(top);
+        var ar=el('p','ay-ar',t);ar.lang='ar';ar.dir='rtl';c.appendChild(ar);
+        c.appendChild(el('p','ay-bn',s.bn[k].text));
+        inn.appendChild(c);
+      });
+      var nav=el('div','qs-nav'),p=el('button','','← আগের সূরা'),x=el('button','','পরের সূরা →');
+      p.type=x.type='button';p.disabled=n<=1;x.disabled=n>=114;
+      p.addEventListener('click',function(){location.hash='surah-'+(n-1);});
+      x.addEventListener('click',function(){location.hash='surah-'+(n+1);});
+      nav.appendChild(p);nav.appendChild(x);inn.appendChild(nav);
+      inn.appendChild(el('p','qr-credit','বাংলা তরজমা: মুহিউদ্দীন খান · তথ্যসূত্র: alquran.cloud'));
+      if(n<114)fetchSurah(n+1).catch(function(){});
+    }).catch(function(){
+      if(my!==token)return;
+      inn.textContent='';
+      var m=el('div','qr-msg');m.appendChild(el('p','','সূরাটি আনা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।'));
+      var b=el('button','','আবার চেষ্টা করুন');b.type='button';b.addEventListener('click',function(){showSurah(n);});
+      m.appendChild(b);inn.appendChild(m);
+    });
+  }
+
+  function route(){
+    var h=(location.hash||'').replace('#','');
+    var m=/^surah-(\d+)$/.exec(h);
+    if(m&&+m[1]>=1&&+m[1]<=114){qr.hidden=false;document.body.classList.add('qlock');showSurah(+m[1]);}
+    else if(h==='quran'){qr.hidden=false;document.body.classList.add('qlock');showList();}
+    else if(/^hadith/.test(h)){return;}
+    else{qr.hidden=true;document.body.classList.remove('qlock');token++;}
+  }
+  document.getElementById('qrBack').addEventListener('click',function(){
+    if(/^#hadith/.test(location.hash))return;
+    if(/^#surah-/.test(location.hash))location.hash='quran';
+    else{try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}route();}
+  });
+  aBtn.addEventListener('click',function(){zoom=zoom>=1.4?0.9:Math.round((zoom+0.15)*100)/100;qr.style.setProperty('--qz',zoom);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!qr.hidden)document.getElementById('qrBack').click();});
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+<script>
+(function(){
+  var B=[['bukhari','সহীহ বুখারী','ইমাম বুখারী (রহ.)'],['muslim','সহীহ মুসলিম','ইমাম মুসলিম (রহ.)'],['abudawud','সুনানে আবু দাউদ','ইমাম আবু দাউদ (রহ.)'],['tirmidhi','জামে তিরমিযী','ইমাম তিরমিযী (রহ.)'],['nasai','সুনানে নাসাঈ','ইমাম নাসাঈ (রহ.)'],['ibnmajah','সুনানে ইবনে মাজাহ','ইমাম ইবনে মাজাহ (রহ.)']];
+  var BASE='https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/',PAGE=30;
+  var qr=document.getElementById('qr'),body=document.getElementById('qrBody'),inn=document.getElementById('qrIn'),
+      title=document.getElementById('qrT'),aBtn=document.getElementById('qrA'),cache={},books={},token=0;
+  function bn(n){try{return Number(n).toLocaleString('bn-BD');}catch(e){return String(n);}}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function book(k){for(var i=0;i<B.length;i++)if(B[i][0]===k)return {key:k,name:B[i][1],by:B[i][2]};return null;}
+  function ok(r){if(!r.ok)throw new Error('http');return r.json();}
+  function getJSON(u){
+    if(cache[u])return Promise.resolve(cache[u]);
+    return fetch(u).then(ok).catch(function(){return fetch(u.replace(/\.json$/,'.min.json')).then(ok);}).then(function(j){return cache[u]=j;});
+  }
+  function sec(ed,n){return getJSON(BASE+ed+'/sections/'+n+'.json');}
+  function open(){qr.hidden=false;document.body.classList.add('qlock');}
+  function fail(my,retry){
+    if(my!==token)return;
+    inn.textContent='';
+    var m=el('div','qr-msg');m.appendChild(el('p','','হাদিস আনা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।'));
+    var b=el('button','','আবার চেষ্টা করুন');b.type='button';b.addEventListener('click',retry);
+    m.appendChild(b);inn.appendChild(m);
+  }
+  function norm(v){return v.trim().toLowerCase().replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c);});}
+
+  /* বইয়ের অধ্যায় তালিকা (API-র metadata থেকে) */
+  function bookSecs(k){
+    if(books[k])return Promise.resolve(books[k]);
+    return sec('ben-'+k,1).then(function(j){
+      var m=(j&&j.metadata)||{},names=m.section||{},det=m.section_details||{},list=[];
+      Object.keys(names).forEach(function(key){
+        var n=+key;if(!n)return;
+        var d=det[key]||{},f=d.hadithnumber_first,l=d.hadithnumber_last;
+        if(d&&f===0&&l===0)return;
+        list.push({n:n,title:(names[key]||'').trim()||('অধ্যায় '+bn(n)),first:f,last:l});
+      });
+      list.sort(function(a,b){return a.n-b.n;});
+      if(!list.length)throw new Error('empty');
+      return books[k]={list:list};
+    });
+  }
+
+  function showBooks(){
+    token++;title.textContent='হাদিস';aBtn.hidden=true;inn.textContent='';
+    inn.appendChild(el('p','qs-head','কোন কিতাব থেকে পড়তে চান?'));
+    var ul=el('ul','qr-list');
+    B.forEach(function(b,i){
+      var li=el('li'),btn=el('button');btn.type='button';
+      btn.appendChild(el('span','qn',bn(i+1)));
+      var m=el('span','qm');m.appendChild(el('b','',b[1]));m.appendChild(el('small','',b[2]));btn.appendChild(m);
+      btn.addEventListener('click',function(){location.hash='hadith-'+b[0];});
+      li.appendChild(btn);ul.appendChild(li);
+    });
+    inn.appendChild(ul);
+    inn.appendChild(el('p','qr-credit','তথ্যসূত্র: hadith-api (fawazahmed0)'));
+    body.scrollTop=0;
+  }
+
+  function showSections(k){
+    var my=++token,b=book(k);
+    title.textContent=b.name;aBtn.hidden=true;inn.textContent='';
+    inn.appendChild(el('p','qr-msg','লোড হচ্ছে…'));body.scrollTop=0;
+    bookSecs(k).then(function(bk){
+      if(my!==token)return;
+      inn.textContent='';
+      var q=el('input','qr-search');q.type='search';q.placeholder='অধ্যায়ের নাম বা নম্বর দিয়ে খুঁজুন';q.setAttribute('aria-label','অধ্যায় খুঁজুন');
+      var ul=el('ul','qr-list'),empty=el('p','qr-empty','কোনো অধ্যায় পাওয়া যায়নি');empty.hidden=true;
+      ul.style.gridTemplateColumns='1fr';
+      bk.list.forEach(function(s){
+        var li=el('li'),btn=el('button');btn.type='button';
+        btn.dataset.k=(s.n+' '+s.title).toLowerCase();
+        btn.appendChild(el('span','qn',bn(s.n)));
+        var m=el('span','qm');m.appendChild(el('b','',s.title));
+        if(s.first!=null&&s.last!=null)m.appendChild(el('small','','হাদিস '+bn(s.first)+' – '+bn(s.last)));
+        btn.appendChild(m);
+        btn.addEventListener('click',function(){location.hash='hadith-'+k+'-'+s.n;});
+        li.appendChild(btn);ul.appendChild(li);
+      });
+      q.addEventListener('input',function(){
+        var v=norm(q.value),n=0;
+        [].forEach.call(ul.children,function(li){var o=!v||li.firstChild.dataset.k.indexOf(v)>-1;li.hidden=!o;if(o)n++;});
+        empty.hidden=n>0;
+      });
+      inn.appendChild(q);inn.appendChild(ul);inn.appendChild(empty);
+      inn.appendChild(el('p','qr-credit','তথ্যসূত্র: hadith-api (fawazahmed0)'));
+    }).catch(function(){fail(my,function(){showSections(k);});});
+  }
+
+  function gradeText(h,a){
+    var g=(h&&h.grades&&h.grades.length?h.grades:(a&&a.grades)||[]),o=[];
+    g.forEach(function(x){if(x&&x.grade)o.push(x.grade+(x.name?' ('+x.name+')':''));});
+    return o.join(' · ');
+  }
+
+  function showSection(k,n){
+    var my=++token,b=book(k);
+    title.textContent=b.name;aBtn.hidden=false;inn.textContent='';
+    inn.appendChild(el('p','qr-msg','লোড হচ্ছে…'));body.scrollTop=0;
+    bookSecs(k).then(function(bk){
+      return Promise.all([sec('ben-'+k,n),sec('ara-'+k,n).catch(function(){return null;})]).then(function(r){return {bk:bk,bn:r[0],ar:r[1]};});
+    }).then(function(d){
+      if(my!==token)return;
+      var idx=-1,cur=null;
+      d.bk.list.forEach(function(s,i){if(s.n===n){idx=i;cur=s;}});
+      var arMap={};((d.ar&&d.ar.hadiths)||[]).forEach(function(h){arMap[String(h.hadithnumber)]=h;});
+      var items=(d.bn&&d.bn.hadiths)||[];
+      inn.textContent='';
+      var hd=el('div','qs-head');hd.appendChild(el('h3','',cur?cur.title:('অধ্যায় '+bn(n))));hd.appendChild(el('small','',b.name+' · হাদিস '+bn(items.length)+'টি'));inn.appendChild(hd);
+      if(!items.length){inn.appendChild(el('p','qr-empty','এই অধ্যায়ে কোনো হাদিস পাওয়া যায়নি।'));}
+      var wrap=el('div'),more=el('div','qs-nav'),shown=0;
+      function render(){
+        var end=Math.min(items.length,shown+PAGE);
+        for(;shown<end;shown++){
+          var h=items[shown],a=arMap[String(h.hadithnumber)],c=el('article','ay'),top=el('div','ay-top');
+          top.appendChild(el('span','ay-no','হাদিস '+bn(h.hadithnumber)));c.appendChild(top);
+          if(a&&a.text){var ar=el('p','ay-ar',a.text);ar.lang='ar';ar.dir='rtl';c.appendChild(ar);}
+          if(h.text)c.appendChild(el('p','ay-bn',h.text));
+          var g=gradeText(h,a);
+          if(g){var gl=el('small','',g);gl.style.cssText='display:block;margin-top:8px;color:#9b7945;font-size:12.5px';c.appendChild(gl);}
+          wrap.appendChild(c);
+        }
+        more.textContent='';
+        if(shown<items.length){
+          var mb=el('button','','আরও দেখুন ('+bn(items.length-shown)+'টি বাকি)');mb.type='button';mb.addEventListener('click',render);more.appendChild(mb);
+        }
+      }
+      render();inn.appendChild(wrap);inn.appendChild(more);
+      var nav=el('div','qs-nav'),p=el('button','','← আগের অধ্যায়'),x=el('button','','পরের অধ্যায় →');
+      p.type=x.type='button';p.disabled=idx<=0;x.disabled=idx<0||idx>=d.bk.list.length-1;
+      p.addEventListener('click',function(){location.hash='hadith-'+k+'-'+d.bk.list[idx-1].n;});
+      x.addEventListener('click',function(){location.hash='hadith-'+k+'-'+d.bk.list[idx+1].n;});
+      nav.appendChild(p);nav.appendChild(x);inn.appendChild(nav);
+      inn.appendChild(el('p','qr-credit','তথ্যসূত্র: hadith-api (fawazahmed0)'));
+    }).catch(function(){fail(my,function(){showSection(k,n);});});
+  }
+
+  function route(){
+    var h=(location.hash||'').replace('#','');
+    var s=/^hadith-([a-z]+)-(\d+)$/.exec(h),b=/^hadith-([a-z]+)$/.exec(h);
+    if(s&&book(s[1])){open();showSection(s[1],+s[2]);}
+    else if(b&&book(b[1])){open();showSections(b[1]);}
+    else if(h==='hadith'){open();showBooks();}
+  }
+  document.getElementById('qrBack').addEventListener('click',function(){
+    var h=location.hash;
+    if(!/^#hadith/.test(h))return;
+    var m=/^#hadith-([a-z]+)-\d+$/.exec(h),b=/^#hadith-([a-z]+)$/.exec(h);
+    if(m)location.hash='hadith-'+m[1];
+    else if(b)location.hash='hadith';
+    else{try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}window.dispatchEvent(new Event('hashchange'));}
+  });
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+<div class="qr" id="fx" hidden role="dialog" aria-modal="true" aria-labelledby="fxT" style="z-index:110">
+  <div class="qr-bar"><button type="button" class="qr-btn" id="fxBack">← ফিরে যান</button><h2 id="fxT"></h2><span style="width:78px"></span></div>
+  <div class="qr-body" id="fxBody"><div class="fx-in" id="fxIn"></div></div>
+  <div class="fx-pl" id="fxPl" hidden>
+    <div class="tt"><button type="button" id="plPrev" aria-label="আগের সূরা">⏮</button><button type="button" class="pp" id="plPP" aria-label="চালান বা থামান">▶</button><button type="button" id="plNext" aria-label="পরের সূরা">⏭</button><b id="plT"></b></div>
+    <div class="sk"><span id="plC">০:০০</span><input type="range" id="plR" min="0" max="1000" value="0" aria-label="অগ্রগতি"><span id="plD">০:০০</span></div>
+  </div>
+</div>
+<script>
+(function(){
+var SN=["আল-ফাতিহা", "আল-বাকারা", "আলে ইমরান", "আন-নিসা", "আল-মায়িদা", "আল-আনআম", "আল-আরাফ", "আল-আনফাল", "আত-তাওবা", "ইউনুস", "হুদ", "ইউসুফ", "আর-রাদ", "ইবরাহীম", "আল-হিজর", "আন-নাহল", "আল-ইসরা", "আল-কাহফ", "মারইয়াম", "ত্বা-হা", "আল-আম্বিয়া", "আল-হাজ্জ", "আল-মুমিনুন", "আন-নূর", "আল-ফুরকান", "আশ-শুআরা", "আন-নামল", "আল-কাসাস", "আল-আনকাবুত", "আর-রূম", "লুকমান", "আস-সাজদা", "আল-আহযাব", "সাবা", "ফাতির", "ইয়াসীন", "আস-সাফফাত", "সোয়াদ", "আয-যুমার", "গাফির", "ফুসসিলাত", "আশ-শূরা", "আয-যুখরুফ", "আদ-দুখান", "আল-জাসিয়া", "আল-আহকাফ", "মুহাম্মাদ", "আল-ফাতহ", "আল-হুজুরাত", "ক্বাফ", "আয-যারিয়াত", "আত-তূর", "আন-নাজম", "আল-কামার", "আর-রহমান", "আল-ওয়াকিয়া", "আল-হাদীদ", "আল-মুজাদালা", "আল-হাশর", "আল-মুমতাহিনা", "আস-সফ", "আল-জুমুআ", "আল-মুনাফিকূন", "আত-তাগাবুন", "আত-তালাক", "আত-তাহরীম", "আল-মুলক", "আল-কলম", "আল-হাক্কা", "আল-মাআরিজ", "নূহ", "আল-জিন", "আল-মুযযাম্মিল", "আল-মুদ্দাসসির", "আল-কিয়ামাহ", "আল-ইনসান", "আল-মুরসালাত", "আন-নাবা", "আন-নাযিআত", "আবাসা", "আত-তাকভীর", "আল-ইনফিতার", "আল-মুতাফফিফীন", "আল-ইনশিকাক", "আল-বুরূজ", "আত-তারিক", "আল-আলা", "আল-গাশিয়া", "আল-ফজর", "আল-বালাদ", "আশ-শামস", "আল-লাইল", "আদ-দুহা", "আল-ইনশিরাহ", "আত-তীন", "আল-আলাক", "আল-কদর", "আল-বাইয়্যিনাহ", "আয-যিলযাল", "আল-আদিয়াত", "আল-কারিআ", "আত-তাকাসুর", "আল-আসর", "আল-হুমাযা", "আল-ফীল", "কুরাইশ", "আল-মাউন", "আল-কাওসার", "আল-কাফিরূন", "আন-নাসর", "আল-লাহাব", "আল-ইখলাস", "আল-ফালাক্ব", "আন-নাস"];
+var fx=document.getElementById('fx'),inn=document.getElementById('fxIn'),ttl=document.getElementById('fxT'),bodyEl=document.getElementById('fxBody'),pl=document.getElementById('fxPl');
+var cur='',timer=0,aud=null,rec=null,sur=0;
+function bn(n){try{return Number(n).toLocaleString('bn-BD',{useGrouping:false});}catch(e){return String(n);}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function sv(k,v){try{localStorage.setItem('mf_'+k,v)}catch(e){}}function ld(k){try{return localStorage.getItem('mf_'+k)}catch(e){return null}}
+function clear(){clearInterval(timer);timer=0;inn.textContent='';}
+
+/* ---------- নামাজের সময় (হানাফী) ---------- */
+var LOC=[['ঢাকা',23.8103,90.4125],['চট্টগ্রাম',22.3569,91.7832],['সিলেট',24.8949,91.8687],['রাজশাহী',24.3745,88.6042],['খুলনা',22.8456,89.5403],['বরিশাল',22.7010,90.3535],['রংপুর',25.7439,89.2752],['ময়মনসিংহ',24.7471,90.4203],['জামালপুর',24.9375,89.9372],['কুমিল্লা',23.4607,91.1809],['নারায়ণগঞ্জ',23.6238,90.5000],['গাজীপুর',23.9999,90.4203],['ফরিদপুর',23.6070,89.8429],['বগুড়া',24.8465,89.3773],['দিনাজপুর',25.6279,88.6332],['কক্সবাজার',21.4272,92.0058],['টাঙ্গাইল',24.2513,89.9167],['নোয়াখালী',22.8696,91.0995],['যশোর',23.1667,89.2081],['পাবনা',24.0064,89.2372]];
+var HM=['মুহাররম','সফর','রবিউল আউয়াল','রবিউস সানি','জমাদিউল আউয়াল','জমাদিউস সানি','রজব','শাবান','রমজান','শাওয়াল','জিলকদ','জিলহজ'];
+var PR=[['Fajr','ফজর','🌙','সুবহে সাদিক'],['Sunrise','সূর্যোদয়','🌅','নামাজের সময় শেষ'],['Dhuhr','জোহর','☀️','দ্বিপ্রহরের পর'],['Asr','আসর','🌤️','হানাফী (মিসলাইন)'],['Maghrib','মাগরিব','🌇','সূর্যাস্ত'],['Isha','এশা','✨','শাফাক অদৃশ্য হলে']];
+function mins(s){var m=/(\d{1,2}):(\d{2})/.exec(s||'');return m?(+m[1])*60+(+m[2]):0}
+function f12(m){m=((m%1440)+1440)%1440;var h=Math.floor(m/60),mm=m%60,ap=h<12?'পূর্বাহ্ণ':'অপরাহ্ণ',h12=h%12||12;return bn(h12)+':'+(mm<10?'০':'')+bn(mm)+' '+ap;}
+function nowSec(tz){try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=+x.value});return ((o.hour%24)*3600)+o.minute*60+o.second;}catch(e){var d=new Date();return d.getHours()*3600+d.getMinutes()*60+d.getSeconds();}}
+function dur(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=s%60;return (h?bn(h)+' ঘণ্টা ':'')+bn(m)+' মিনিট '+(h?'':bn(c)+' সেকেন্ড');}
+function pad(n){return n<10?'0'+n:''+n}
+function salatPage(){
+  ttl.textContent='নামাজের সময়';clear();
+  var saved=ld('loc')||'0',locs=LOC.slice();
+  var hero=el('div','fx-hero'),top=el('div','fx-top'),lw=el('div','fx-loc'),sel=el('select');sel.setAttribute('aria-label','এলাকা নির্বাচন');
+  locs.forEach(function(l,i){var o=el('option','',l[0]);o.value=i;sel.appendChild(o);});
+  var g=el('option','','📍 আমার অবস্থান');g.value='gps';sel.appendChild(g);
+  var idx=ld('loc');sel.value=(idx==='gps')?'gps':(idx&&locs[+idx]?idx:'0');
+  lw.appendChild(sel);top.appendChild(lw);
+  var dt=el('div','fx-date');top.appendChild(dt);hero.appendChild(top);
+  var mid=el('div','fx-mid'),ring=el('div','fx-ring');
+  ring.innerHTML='<svg viewBox="0 0 120 120" aria-hidden="true"><circle class="tr" cx="60" cy="60" r="54" fill="none" stroke-width="8"/><circle class="pg" cx="60" cy="60" r="54" fill="none" stroke-width="8" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="339.3"/></svg><div class="ic">🕌</div>';
+  var nx=el('div','fx-next');nx.innerHTML='<small>পরবর্তী ওয়াক্ত</small><b>—</b><div class="cd">লোড হচ্ছে…</div><div class="at"></div>';
+  mid.appendChild(ring);mid.appendChild(nx);hero.appendChild(mid);inn.appendChild(hero);
+  var list=el('ul','fx-list');inn.appendChild(list);
+  var mk=el('div');inn.appendChild(mk);
+  inn.appendChild(el('p','fx-note','হিসাব: হানাফী মাযহাব (আসর মিসলাইন) · ইউনিভার্সিটি অব ইসলামিক সাইন্সেস, করাচি পদ্ধতি। স্থানীয় ক্যালেন্ডারের সঙ্গে ১–২ মিনিট পার্থক্য হতে পারে।'));
+  var tok=0,tz='Asia/Dhaka',ev=[];
+  function render(T,hj){
+    var mins6=PR.map(function(p){return mins(T[p[0]])});
+    ev=mins6;list.textContent='';
+    PR.forEach(function(p,i){var li=el('li','fx-row');li.dataset.i=i;li.appendChild(el('span','ri',p[2]));var b=el('b','',p[1]);b.appendChild(el('small','',p[3]));li.appendChild(b);li.appendChild(el('span','t',f12(mins6[i])));list.appendChild(li);});
+    var mm=[['সূর্যোদয়ের পর প্রায় ১৫ মিনিট',f12(mins6[1])+' – '+f12(mins6[1]+15)],['দ্বিপ্রহর (যাওয়াল) — জোহরের আগে',f12(mins6[2]-6)+' – '+f12(mins6[2])],['সূর্যাস্তের আগে প্রায় ১৫ মিনিট',f12(mins6[4]-15)+' – '+f12(mins6[4])]];
+    mk.textContent='';mk.appendChild(el('div','fx-h','মাকরূহ ওয়াক্ত (নামাজ পড়া নিষেধ)'));var box=el('div','fx-mk');
+    mm.forEach(function(x){var d=el('div');d.appendChild(el('span','',x[0]));d.appendChild(el('b','',x[1]));box.appendChild(d)});mk.appendChild(box);
+    var now=new Date();
+    var gd='';try{gd=now.toLocaleDateString('bn-BD',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:tz})}catch(e){gd=now.toLocaleDateString('bn-BD')}
+    dt.innerHTML='';var b1=el('b','',gd);dt.appendChild(b1);
+    if(hj&&hj.month)dt.appendChild(document.createTextNode(bn(hj.day)+' '+(HM[(+hj.month.number)-1]||'')+' '+bn(hj.year)+' হিজরি'));
+    tick();
+  }
+  function tick(){
+    if(!ev.length)return;
+    var s=nowSec(tz),m=s/60,ni=-1;
+    for(var i=0;i<6;i++){if(ev[i]*60>s){ni=i;break;}}
+    var nextS,prevS,nm,ci;
+    if(ni===-1){ni=0;nextS=(ev[0]+1440)*60;prevS=ev[5]*60;ci=5;}else{nextS=ev[ni]*60;prevS=ni===0?(ev[5]-1440)*60:ev[ni-1]*60;ci=ni===0?5:ni-1;}
+    nm=PR[ni][1];
+    nx.querySelector('b').textContent=nm;
+    nx.querySelector('.cd').textContent=dur(nextS-s)+' বাকি';
+    nx.querySelector('.at').textContent=f12(ev[ni])+' এ শুরু';
+    ring.querySelector('.ic').textContent=PR[ni][2];
+    var fr=Math.min(1,Math.max(0,(s-prevS)/(nextS-prevS)));
+    ring.querySelector('.pg').style.strokeDashoffset=(339.3*(1-fr)).toFixed(1);
+    [].forEach.call(list.children,function(li,i){li.className='fx-row'+(i===ci?' now':(i<ci?' done':''));});
+  }
+  function load(){
+    var my=++tok;nx.querySelector('.cd').textContent='লোড হচ্ছে…';
+    var v=sel.value;sv('loc',v);
+    function go(lat,lng){
+      var d=new Date(),ds=pad(d.getDate())+'-'+pad(d.getMonth()+1)+'-'+d.getFullYear(),key='t_'+lat.toFixed(2)+'_'+lng.toFixed(2)+'_'+ds,c=ld(key);
+      function ok(j){if(my!==tok)return;tz=(j.data.meta&&j.data.meta.timezone)||'Asia/Dhaka';render(j.data.timings,j.data.date&&j.data.date.hijri);}
+      if(c){try{ok(JSON.parse(c));return;}catch(e){}}
+      fetch('https://api.aladhan.com/v1/timings/'+ds+'?latitude='+lat+'&longitude='+lng+'&method=1&school=1').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){if(!j||!j.data||!j.data.timings)throw 0;sv(key,JSON.stringify(j));ok(j);}).catch(function(){
+        if(my!==tok)return;ev=[];list.textContent='';mk.textContent='';nx.querySelector('b').textContent='—';nx.querySelector('.cd').textContent='সময় আনা যায়নি';
+        var m=el('div','fx-msg');m.appendChild(el('p','','ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।'));var b=el('button','','আবার চেষ্টা করুন');b.type='button';b.addEventListener('click',load);m.appendChild(b);list.appendChild(m);
+      });
+    }
+    if(v==='gps'){
+      if(!navigator.geolocation){sel.value='0';load();return;}
+      navigator.geolocation.getCurrentPosition(function(p){if(my===tok)go(p.coords.latitude,p.coords.longitude);},function(){if(my!==tok)return;sel.value='0';nx.querySelector('.cd').textContent='অবস্থান পাওয়া যায়নি, ঢাকার সময় দেখানো হচ্ছে';sv('loc','0');setTimeout(load,900);},{timeout:10000,maximumAge:600000});
+    }else{var l=locs[+v]||locs[0];go(l[1],l[2]);}
+  }
+  sel.addEventListener('change',load);
+  timer=setInterval(tick,1000);
+  load();
+}
+
+/* ---------- তিলাওয়াত (ক্বারী) ---------- */
+var RC=[['মিশারি রাশিদ আল-আফাসি','কুয়েত','م','ar.alafasy','https://server8.mp3quran.net/afs/'],['আব্দুর রহমান আস-সুদাইস','মক্কা · হারাম শরিফ','س','ar.abdurrahmaansudais','https://server11.mp3quran.net/sds/'],['সাউদ আশ-শুরাইম','মক্কা · হারাম শরিফ','ش','ar.saoodshuraym','https://server7.mp3quran.net/shur/'],['মাহের আল-মুআইকিলি','মক্কা · হারাম শরিফ','م','ar.mahermuaiqly','https://server12.mp3quran.net/maher/'],['আব্দুল বাসিত আব্দুস সামাদ','মিসর · মুরাত্তাল','ع','ar.abdulbasitmurattal','https://server7.mp3quran.net/basit/'],['মাহমুদ খলিল আল-হুসারি','মিসর · মুরাত্তাল','ح','ar.husary','https://server13.mp3quran.net/husr/'],['মুহাম্মাদ সিদ্দিক আল-মিনশাবি','মিসর · মুরাত্তাল','ص','ar.minshawi','https://server10.mp3quran.net/minsh/'],['আহমাদ আল-আজমি','সৌদি আরব','أ','ar.ahmedajamy','https://server10.mp3quran.net/ajm/'],['আবু বকর আশ-শাতিরি','সৌদি আরব','ب','ar.shaatree','https://server11.mp3quran.net/shatri/'],['সাদ আল-গামিদি','সৌদি আরব','غ','','https://server7.mp3quran.net/s_gmd/']];
+function srcs(r,n){var a=[];if(r[3])a.push('https://cdn.islamic.network/quran/audio-surah/128/'+r[3]+'/'+n+'.mp3');if(r[4])a.push(r[4]+('00'+n).slice(-3)+'.mp3');return a;}
+function tm(x){if(!isFinite(x))return '০:০০';var m=Math.floor(x/60),s=Math.floor(x%60);return bn(m)+':'+(s<10?'০':'')+bn(s);}
+var plT=document.getElementById('plT'),plPP=document.getElementById('plPP'),plR=document.getElementById('plR'),plC=document.getElementById('plC'),plD=document.getElementById('plD');
+function stopAudio(){if(aud){try{aud.pause();}catch(e){}aud.removeAttribute('src');aud.load&&aud.load();}pl.hidden=true;plPP.textContent='▶';}
+function play(n,tryI){
+  if(!rec)return;sur=n;tryI=tryI||0;var L=srcs(rec,n);
+  if(!aud){aud=new Audio();aud.preload='none';
+    aud.addEventListener('timeupdate',function(){plC.textContent=tm(aud.currentTime);plD.textContent=tm(aud.duration);if(aud.duration)plR.value=Math.round(aud.currentTime/aud.duration*1000);});
+    aud.addEventListener('play',function(){plPP.textContent='⏸';});aud.addEventListener('pause',function(){plPP.textContent='▶';});
+    aud.addEventListener('ended',function(){if(sur<114)play(sur+1);});
+    aud.addEventListener('error',function(){if(!aud.getAttribute('src'))return;var t=+aud.dataset.t||0,L2=srcs(rec,sur);if(t+1<L2.length)play(sur,t+1);else{plT.textContent='অডিও পাওয়া যায়নি — অন্য ক্বারী বা পরে চেষ্টা করুন';plPP.textContent='▶';}});
+  }
+  if(tryI>=L.length)return;
+  aud.dataset.t=tryI;aud.src=L[tryI];plT.textContent='সূরা '+SN[n-1]+' · '+rec[0];pl.hidden=false;
+  var p=aud.play();if(p&&p.catch)p.catch(function(){});
+  [].forEach.call(inn.querySelectorAll('.fx-row[data-n]'),function(r){r.classList.toggle('now',+r.dataset.n===n);});
+}
+plPP.addEventListener('click',function(){if(!aud||!aud.getAttribute('src'))return;if(aud.paused){var p=aud.play();if(p&&p.catch)p.catch(function(){});}else aud.pause();});
+document.getElementById('plPrev').addEventListener('click',function(){if(sur>1)play(sur-1);});
+document.getElementById('plNext').addEventListener('click',function(){if(sur<114)play(sur+1);});
+plR.addEventListener('input',function(){if(aud&&aud.duration)aud.currentTime=aud.duration*plR.value/1000;});
+function recList(){
+  ttl.textContent='তিলাওয়াত';clear();
+  inn.appendChild(el('p','fx-note','কোন ক্বারীর তিলাওয়াত শুনতে চান? (ইন্টারনেট লাগবে)'));
+  var g=el('div','fx-rg');
+  RC.forEach(function(r){var b=el('button','fx-rc');b.type='button';var a=el('span','fx-av',r[2]);a.lang='ar';b.appendChild(a);b.appendChild(el('b','',r[0]));b.appendChild(el('small','',r[1]));b.addEventListener('click',function(){rec=r;surList();});g.appendChild(b);});
+  inn.appendChild(g);
+}
+function surList(){
+  clear();ttl.textContent='তিলাওয়াত';
+  var ch=el('div','fx-ch'),a=el('span','fx-av',rec[2]);a.lang='ar';ch.appendChild(a);ch.appendChild(el('b','',rec[0]));var bk=el('button','','বদলান');bk.type='button';bk.addEventListener('click',function(){stopAudio();recList();});ch.appendChild(bk);inn.appendChild(ch);
+  var q=el('input','qr-search');q.type='search';q.placeholder='সূরার নাম বা নম্বর দিয়ে খুঁজুন';q.setAttribute('aria-label','সূরা খুঁজুন');inn.appendChild(q);
+  var ul=el('ul','fx-list');
+  SN.forEach(function(nm,k){var n=k+1,li=el('li','fx-row');li.dataset.n=n;li.dataset.k=(n+' '+nm).toLowerCase();li.style.cursor='pointer';li.appendChild(el('span','ri',bn(n)));var b=el('b','',nm);li.appendChild(b);li.appendChild(el('span','t','▶'));li.addEventListener('click',function(){play(n);});ul.appendChild(li);});
+  inn.appendChild(ul);
+  q.addEventListener('input',function(){var v=q.value.trim().toLowerCase().replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c);});[].forEach.call(ul.children,function(li){li.hidden=!!v&&li.dataset.k.indexOf(v)<0;});});
+  if(sur&&!pl.hidden)[].forEach.call(ul.children,function(r){r.classList.toggle('now',+r.dataset.n===sur);});
+}
+
+/* ---------- তাসবিহ ---------- */
+function tasbih(){
+  ttl.textContent='তাসবিহ';clear();
+  var cnt=+(ld('tc')||0),tg=+(ld('tt')||33),w=el('div','fx-tb');
+  var tgw=el('div','tg'),big=el('button','big'),st=el('div','st'),rs=el('button','rs','রিসেট');big.type=rs.type='button';
+  [33,99,100,0].forEach(function(t){var b=el('button','',t?bn(t):'অসীম');b.type='button';b.addEventListener('click',function(){tg=t;sv('tt',t);cnt=0;sv('tc',0);up();});b.dataset.t=t;tgw.appendChild(b);});
+  function up(){big.textContent=bn(cnt);st.textContent=tg?('লক্ষ্য: '+bn(tg)+' · বাকি '+bn(Math.max(0,tg-cnt))):'লক্ষ্য ছাড়া গণনা';[].forEach.call(tgw.children,function(b){b.className=(+b.dataset.t===tg)?'on':'';});}
+  big.addEventListener('click',function(){cnt++;sv('tc',cnt);if(tg&&cnt===tg){try{navigator.vibrate&&navigator.vibrate([120,60,120]);}catch(e){}}else{try{navigator.vibrate&&navigator.vibrate(12);}catch(e){}}up();});
+  rs.addEventListener('click',function(){cnt=0;sv('tc',0);up();});
+  w.appendChild(tgw);w.appendChild(big);w.appendChild(st);w.appendChild(el('div'));w.lastChild.style.marginTop='14px';w.lastChild.appendChild(rs);inn.appendChild(w);up();
+}
+
+/* ---------- বাকি ফিচার: ধাপে ধাপে যোগ হচ্ছে ---------- */
+function stub(k){
+  var c=document.querySelector('a.feature[data-k="'+k+'"]');clear();
+  var n=c?c.querySelector('h3').textContent:'ফিচার',ic=c?c.querySelector('.feature-icon').textContent:'✨',d=c?c.querySelector('p').textContent:'';
+  ttl.textContent=n;
+  var s=el('div','fx-st');s.appendChild(el('div','ic',ic));s.appendChild(el('h3','',n));s.appendChild(el('p','',d));
+  s.appendChild(el('div','pill','ওয়েবসাইটে ধাপে ধাপে যোগ হচ্ছে'));s.appendChild(el('p','','এই ফিচারটি এখন পুরোপুরি আল-মিফতাহ অ্যাপে ব্যবহার করা যাবে।'));
+  var a=el('a','fx-btn','অ্যাপ ডাউনলোড করুন');a.href='index.html';s.appendChild(a);inn.appendChild(s);
+}
+
+function route(){
+  var h=(location.hash||'').replace('#',''),m=/^f-([a-z]+)$/.exec(h);
+  if(m){
+    var k=m[1];
+    if(cur!==k){cur=k;stopAudio();rec=null;sur=0;
+      if(k==='salat')salatPage();else if(k==='tilawat')recList();else if(k==='tasbih')tasbih();else stub(k);bodyEl.scrollTop=0;}
+    fx.hidden=false;document.body.style.overflow='hidden';
+  }else if(!fx.hidden){fx.hidden=true;document.body.style.overflow='';cur='';clear();stopAudio();}
+}
+document.getElementById('fxBack').addEventListener('click',function(){
+  if(/^#f-/.test(location.hash)){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}route();}
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!fx.hidden)document.getElementById('fxBack').click();});
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+<div class="vc" id="vc" hidden role="dialog" aria-modal="true" aria-labelledby="vcT"><div class="vc-b"><button type="button" class="vc-x" id="vcX" aria-label="বন্ধ করুন">&#10005;</button><h3 id="vcT">দর্শক পরিসংখ্যান</h3><p class="s">প্রতিদিন কতজন ঢুকেছেন</p><div id="vcIn"></div></div></div>
+<script>
+(function(){
+var NS='ahmadjakwan25-mifta-web',API='https://abacus.jasoncameron.dev/';
+function ld(k){try{return localStorage.getItem('mf_'+k)}catch(e){return null}}function sv(k,v){try{localStorage.setItem('mf_'+k,v)}catch(e){}}
+function bn(n){try{return Number(n).toLocaleString('bn-BD',{useGrouping:true});}catch(e){return String(n);}}
+function dayKey(off){var d=new Date(Date.now()-(off||0)*864e5);try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);}catch(e){return d.toISOString().slice(0,10);}}
+function hit(k){return fetch(API+'hit/'+NS+'/'+k).then(function(r){if(!r.ok)throw 0;return r.json();});}
+function get(k){return fetch(API+'get/'+NS+'/'+k).then(function(r){if(r.status===404)return {value:0};if(!r.ok)throw 0;return r.json();}).then(function(j){return +j.value||0;});}
+/* প্রতিদিন একটি ব্রাউজার থেকে একবার গণনা */
+setTimeout(function(){
+  try{var t=dayKey(0);if(ld('owner')||ld('vc_'+t))return;
+  hit('d-'+t).then(function(){sv('vc_'+t,'1');hit('total').catch(function(){});}).catch(function(){});}catch(e){}
+},1200);
+var vc=document.getElementById('vc'),vin=document.getElementById('vcIn');
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function show(){
+  sv('owner','1');vc.hidden=false;vin.textContent='';vin.appendChild(el('p','vc-n','লোড হচ্ছে…'));
+  var keys=[];for(var i=0;i<14;i++)keys.push(dayKey(i));
+  Promise.all(keys.map(function(k){return get('d-'+k).catch(function(){return -1;});}).concat([get('total').catch(function(){return -1;})])).then(function(v){
+    var tot=v.pop();vin.textContent='';
+    if(v.every(function(x){return x<0;})){vin.appendChild(el('p','vc-n','পরিসংখ্যান আনা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।'));return;}
+    var big=el('div','vc-big'),a=el('div'),b=el('div');
+    a.appendChild(el('b','',bn(Math.max(0,v[0]))));a.appendChild(el('span','','আজ'));
+    b.appendChild(el('b','',tot>=0?bn(tot):'—'));b.appendChild(el('span','','সর্বমোট'));big.appendChild(a);big.appendChild(b);vin.appendChild(big);
+    var mx=Math.max.apply(null,v.map(function(x){return Math.max(0,x);}).concat([1]));
+    keys.forEach(function(k,i){
+      var r=el('div','vc-r'),d=el('span','d');
+      try{d.textContent=new Date(k+'T12:00:00+06:00').toLocaleDateString('bn-BD',{day:'numeric',month:'short',weekday:'short'});}catch(e){d.textContent=k;}
+      var bar=el('span','bar'),f=el('i');f.style.width=(Math.max(0,v[i])/mx*100)+'%';bar.appendChild(f);
+      r.appendChild(d);r.appendChild(bar);r.appendChild(el('span','n',v[i]<0?'—':bn(v[i])));vin.appendChild(r);
+    });
+    vin.appendChild(el('p','vc-n','প্রতিটি ব্রাউজার দিনে একবার গণনা হয়। আপনার নিজের ফোনের ভিজিট আর গণনা হবে না।'));
+  });
+}
+var taps=0,tmr=0,tp=document.getElementById('vcTap');
+if(tp)tp.addEventListener('click',function(){taps++;clearTimeout(tmr);tmr=setTimeout(function(){taps=0;},2500);if(taps>=5){taps=0;show();}});
+document.getElementById('vcX').addEventListener('click',function(){vc.hidden=true;});
+vc.addEventListener('click',function(e){if(e.target===vc)vc.hidden=true;});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!vc.hidden)vc.hidden=true;});
+})();
+</script>
+<div class="dev" id="dev" hidden role="dialog" aria-modal="true" aria-labelledby="devT">
+<div class="dh">
+<button type="button" class="back" id="devBack">&#8592; ফিরে যান</button>
+<div class="pf"><img src="data:image/webp;base64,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" width="600" height="600" alt="যাকওয়ান আহমদ"></div>
+<h2 id="devT">যাকওয়ান আহমদ</h2>
+<p class="role">Developer | Islamic Educator | Technology Enthusiast</p>
+</div>
+<div class="di">
+<div class="dc">
+<p>যাকওয়ান আহমদ বাংলাদেশের জামালপুর জেলার ইসলামপুর থানাধীন ৪ নং চর নতুন পাড়া গ্রামের অধিবাসী। তাঁর পিতার নাম জহুরুল ইসলাম। দ্বীনি শিক্ষা, জ্ঞানচর্চা এবং প্রযুক্তির কল্যাণকর ব্যবহারের প্রতি আগ্রহ নিয়ে তাঁর পথচলা।</p>
+</div>
+<div class="dc">
+<h3>শিক্ষাজীবন</h3>
+<p>তাঁর শিক্ষাজীবনের সূচনা নিজ গ্রামের ঐতিহ্যবাহী দ্বীনি শিক্ষাপ্রতিষ্ঠান মহিইউস সুন্নাহ মাদরাসায়। প্রাথমিক শিক্ষা সম্পন্ন করার পর তিনি হাসমতিয়া মাখযানুল উলূম মাদরাসায় অধ্যয়ন করেন। পরবর্তীতে জামালপুর জেলার মেলান্দহে অবস্থিত জামিয়া হোসাইনিয়া আরাবিয়ায় মিজান জামাত থেকে ধারাবাহিকভাবে দাওরায়ে হাদিস ও আরবী সাহিত্য অধ্যয়ন সম্পন্ন করেন। উচ্চতর ইসলামী আইনশাস্ত্রের বিশেষায়িত শিক্ষা অর্জনের লক্ষ্যে পরবর্তীতে ঢাকার বিমানবন্দর এলাকায় অবস্থিত জামিয়া বাবুস সালামে ইফতা বিভাগে অধ্যয়ন করে ইফতা সম্পন্ন করেন।</p>
+</div>
+<div class="dc">
+<h3>কর্মজীবন ও বর্তমান খিদমত</h3>
+<p>বর্তমানে তিনি ঢাকার বিমানবন্দর এলাকায় অবস্থিত কেন্দ্রীয় দারুল উলুম বাবুস সালাম মাদরাসায় দ্বীনি খিদমতে নিয়োজিত রয়েছেন। ইলমে দ্বীনের শিক্ষা, প্রচার-প্রসার এবং দ্বীনি অঙ্গনে অবদান রাখার প্রত্যয়ে তিনি তাঁর কর্মজীবন পরিচালনা করছেন।</p>
+</div>
+<div class="dc">
+<h3>প্রযুক্তি ও ডিজিটাল উদ্যোগ</h3>
+<p>দ্বীনি শিক্ষার পাশাপাশি আধুনিক প্রযুক্তি ও তথ্যপ্রযুক্তির জগতেও তাঁর বিশেষ আগ্রহ রয়েছে। প্রযুক্তিকে মানবকল্যাণ ও দ্বীনি উপকারের মাধ্যম হিসেবে কাজে লাগানোর প্রত্যয়ে তিনি ওয়েবসাইট, ওয়েব অ্যাপ্লিকেশন এবং বিভিন্ন ডিজিটাল সেবা তৈরিতে কাজ করছেন।</p>
+<p>তাঁর উল্লেখযোগ্য উদ্যোগগুলোর মধ্যে রয়েছে আল-মিফতাহ (Al-Miftah)—একটি ইসলামিক ডিজিটাল অ্যাপ, যার মাধ্যমে ইসলামী জ্ঞান, প্রয়োজনীয় তথ্য ও উপকারী বিষয়বস্তু সহজে মানুষের কাছে পৌঁছে দেওয়ার প্রচেষ্টা অব্যাহত রয়েছে।</p>
+<p>তিনি বিশ্বাস করেন, সঠিক উদ্দেশ্য ও দায়িত্বশীল ব্যবহারের মাধ্যমে আধুনিক প্রযুক্তি দ্বীনি শিক্ষা ও মানবকল্যাণের গুরুত্বপূর্ণ সহযোগী হতে পারে।</p>
+</div>
+<div class="dc">
+<h3>ব্যক্তিগত প্রত্যয়</h3>
+<p>ইলম, আমল, প্রযুক্তি ও সেবার সমন্বয়ে কল্যাণকর কিছু করার প্রত্যাশাই তাঁর পথচলার অনুপ্রেরণা। মানুষের উপকারে আসে এবং দ্বীন ও সমাজের কল্যাণে ভূমিকা রাখে—এমন কাজের সঙ্গে নিজেকে সম্পৃক্ত রাখাই তাঁর অভিপ্রায়।</p>
+</div>
+<div class="dc info">
+<p><b>ঠিকানা:</b> ৪ নং চর নতুন পাড়া, ইসলামপুর, জামালপুর, বাংলাদেশ।</p>
+<p><b>পিতা:</b> জহুরুল ইসলাম।</p>
+<p><b>বর্তমান কর্মস্থল:</b> কেন্দ্রীয় দারুল উলুম বাবুস সালাম মাদরাসা, বিমানবন্দর, ঢাকা।</p>
+</div>
+<div class="dq">মহান আল্লাহ তাআলার সন্তুষ্টি অর্জন এবং দ্বীন ও মানবতার কল্যাণে নিজেকে নিয়োজিত রাখাই হোক জীবনের মূল লক্ষ্য।</div>
+</div>
+</div>
+<script>
+(function(){
+  var d=document.getElementById('dev'),viaClick=false,locked=false;
+  function sync(){
+    var on=location.hash.toLowerCase()==='#developer';
+    d.hidden=!on;
+    if(on){document.body.style.overflow='hidden';locked=true;}else if(locked){document.body.style.overflow='';locked=false;}
+    if(on)d.scrollTop=0;
+  }
+  [].forEach.call(document.querySelectorAll('.devb'),function(b){b.addEventListener('click',function(){viaClick=true;location.hash='developer';});});
+  document.getElementById('devBack').addEventListener('click',function(){
+    if(viaClick){history.back();}
+    else{try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}sync();}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hidden)document.getElementById('devBack').click();});
+  window.addEventListener('hashchange',sync);
+  sync();
+})();
+</script>
+</body>
+</html>
